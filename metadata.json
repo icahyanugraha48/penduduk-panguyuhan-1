@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Kependudukan RT/RW/Wilayah",
+  "description": "Sistem manajemen data warga tingkat RT, RW, dan Kepala Wilayah, lengkap dengan pengelolaan surat pengantar, rekam medis, mutasi kependudukan real-time, serta manajemen hak akses admin & operator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

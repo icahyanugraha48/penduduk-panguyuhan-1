@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIP-Kependudukan | Sistem Informasi RT, RW & Wilayah</title>
+    <script>
+      // Make window.fetch writable and configurable to prevent "Cannot set property fetch of #<Window> which has only a getter" in sandboxed environments
+      try {
+        let currentFetch = window.fetch;
+        Object.defineProperty(window, 'fetch', {
+          configurable: true,
+          enumerable: true,
+          get() {
+            return currentFetch;
+          },
+          set(value) {
+            currentFetch = value;
+          }
+        });
+      } catch (e) {
+        console.warn('Sandbox fetch patch failed:', e);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
